@@ -72,9 +72,6 @@ License: Creative Commons Attribution 4.0 International
 
 https://creativecommons.org/licenses/by/4.0/
 
-## Data Attribution
-
-All credit for the original datasets belongs to their respective authors. The datasets are included for educational purposes and to allow the results of this project to be reproduced. The original CSV files were not modified.
 
 ## Limitations
 Differences in grooming measurements, sample sizes, and observation methods limit direct comparisons across the three datasets.
